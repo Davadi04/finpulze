@@ -1,0 +1,10 @@
+.env
+*.env
+backup.conf
+*.pem
+*.dump
+plan.bin
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
